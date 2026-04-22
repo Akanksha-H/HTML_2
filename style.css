@@ -1,0 +1,32 @@
+.text{
+    border: 2px solid black;
+    font-family: cursive;
+    font-size: larger;
+    display: inline-block;
+}
+
+#first_text{
+    color: #000;
+    font-weight: bold;
+}
+
+.container{
+    display: flex;
+    flex: 0.5;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-direction: row-reverse;
+}
+
+<!--vh to adjust in every device-->
+.box{
+    border: 2px solid black;
+    font-family: cursive;
+    font-size: larger;
+    display: inline-block;
+    padding: 12px;
+    border-radius: 12px;
+    
+    height: 500vh;
+}

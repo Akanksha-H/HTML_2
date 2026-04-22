@@ -1,0 +1,421 @@
+div.header_line{
+    display: flex;
+    
+    align-items: center;
+    margin-top: 50px;
+    gap: 30px;   
+    background-color: #ff6622;  
+    padding: 5px 20px; 
+    color: rgb(36, 34, 34); 
+    
+    
+}
+
+.social-row {
+  display: flex;
+  gap: 10px;
+  margin-left: auto; 
+}
+
+#icon_btn.fa:hover{
+    color: #fff;          
+    text-decoration: none;
+    font-size: 20px;
+    
+}
+
+p.header_line {
+    margin: 5;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+     font-weight: bold; 
+}
+
+div.menu_line {
+    display: flex;         
+    flex-direction: row;    
+    gap: 30px;              
+    align-items: center;
+}
+
+
+p.logo_line {
+    font-size: 20px;       
+    margin: 0;              
+    color: rgb(22, 22, 22);  
+    font-family: Arial, sans-serif;
+    cursor: pointer;
+    font-weight: bold;  
+}
+
+header.logo_line{
+     font-size: 50px;  
+}
+
+
+.navbar-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between; 
+    padding: 20px 40px;
+}
+
+.image_container {
+    display: flex;
+    justify-content: center; /* Centers the picture div horizontally */
+    margin-top: 30px;
+     width: 100%;
+    margin-top: 20px;
+}
+
+.picture img {
+    height: 500px;
+    width: 100%;             
+    border: 1px solid #ddd; 
+    margin-left: 0px;
+    margin-right: 0;
+}
+
+.hero-banner {
+    
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+                      url('https://images.pexels.com/photos/30642931/pexels-photo-30642931.jpeg');
+    background-size: cover;       
+    background-position: center;  
+    height: 600px;               
+    
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+    font-family: Arial, sans-serif;
+}
+
+
+.hero-btn {
+    display: inline-block;
+    background-color: #ff6622;    
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 20px;
+    
+    
+    border: none;                 
+    border-radius: 4px;           
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background-color: #e65511;    
+}
+
+.items {
+    display: flex;
+    flex-direction: column; /* This puts Title on top and Cards below */
+    width: 100%;
+    padding: 10px;
+}
+
+.items h1 {
+    text-align: center;      /* Centers the title */
+    font-size: 36px;         /* Controlled size */
+    margin-bottom: 40px;     /* Space between title and shoes */
+    width: 100%;             /* Ensures it stays above the grid */
+    font-family: Arial, sans-serif;
+}
+
+p.item_name{
+    font-size: 30px;
+    margin-bottom: 10px;
+    font-family: Arial, sans-serif; 
+}
+
+.item_pic{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 20px; 
+    padding: 40px;
+}
+
+.card {
+    background-color: #fff;
+    border: 1px solid #eee;    /* Thin, subtle border */
+    border-radius: 15px;       /* Rounded corners */
+    padding: 15px;
+    text-align: center;
+   
+}
+
+
+.card img {
+    width: 100%;
+    height: 250px;             /* Fixed height for uniformity */
+    object-fit: cover;         /* Crops image to fit without stretching */
+    border-radius: 10px;
+}
+
+.buy_button {
+    background-color: #ff6622;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;        /* Rounded button corners */
+    cursor: pointer;
+    font-weight: bold;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.buy_button:hover {
+    background-color: #e65511;
+}
+
+/* 5. Text Styling */
+.name { font-weight: bold; margin-top: 10px; font-size: large;}
+.price { color: #11a568; margin-bottom: 10px;font-size: large }
+
+/* 1. The Container: Force a 50/50 split side-by-side */
+.new_launches {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* This creates two equal-width columns */
+    align-items: center;            /* Centers text and image vertically */
+    gap: 40px;                      /* Space between the image and text */
+    margin-top: 50px;
+    padding: 0 40px;                /* Side padding so it doesn't touch edges */
+}
+
+/* 2. The Text Style (Centered and Bold) */
+.text {
+    text-align: center;             /* Centers the text horizontally */
+    font-weight: lighter;               
+    font-size: 18px;                /* Readable body size */
+    line-height: 1.6;               /* Clean spacing between lines */
+    font-family: 'Times New Roman', Times, serif;
+}
+
+/* 3. The Image Style (Full width of its half) */
+.new_launches img {
+    width: 100%;                    /* Fills exactly half the page */
+    height: auto;
+    max-height: 500px;  
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1); 
+}
+
+.new_launches h1 {
+    text-align: center;      /* Centers the title */
+    font-size: 36px;         /* Controlled size */
+    margin-bottom: 40px;     /* Space between title and shoes */
+    width: 100%;             /* Ensures it stays above the grid */
+    font-family: Arial, sans-serif;
+}
+
+.read_button {
+    background-color: #ff6622;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;        /* Rounded button corners */
+    cursor: pointer;
+    font-weight: bold;
+    width: 200px;
+    margin-top: 10px;
+}
+
+.read_button:hover {
+    background-color: #e65511;
+}
+
+.reviews{
+    background-color: rgb(245, 221, 193);
+
+}
+
+.reviews h1 {
+    text-align: center;      /* Centers the title */
+    font-size: 36px; 
+    margin-top: 30px;        /* Controlled size */
+    margin-bottom: 40px;     /* Space between title and shoes */
+    width: 100%;             /* Ensures it stays above the grid */
+    font-family: Arial, sans-serif;
+    font-weight: lighter;
+    padding-top: 30px;
+}
+
+.reviews p{
+    text-align: center;
+    font-size: medium;
+    margin-bottom: 40px;
+    width:100%;
+    font-family: Arial, sans-serif;
+    font-weight: 100;
+}
+
+.customer_info{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}  
+
+.text h1{
+    text-align: center;
+    font-size: larger;
+    margin-bottom: 40px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;   
+}
+
+.text p{
+    text-align: center;
+    font-size: medium;
+    margin:auto;
+    width:100%;
+    font-family: Arial, sans-serif;
+    font-weight: 100;
+}
+
+.review-img {
+    width: 80px;            /* Set a fixed size */
+    height: 80px;
+    border-radius: 50%;     /* Key property for a perfect circle */
+    object-fit: cover;      /* Prevents the image from stretching */
+    margin-bottom: 15px;    /* Space between image and text */
+    border: 3px solid #fff; /* Optional: white border to pop against the blue box */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+
+
+.reviewing {
+    background-color: aliceblue;
+    margin-left: 40px;      /* Reduced margin to make boxes look better */
+    margin-right: 40px;
+    margin-bottom: 50px;
+    height: 250px;            
+    border-radius: 15px;    /* Rounded corners */
+    
+    /* ADD THESE FOR THE BOX LOOK */
+    border: 1px solid #ddd; /* Thin, reduced border */
+    padding: 20px;          /* Space inside the box so text doesn't touch the border */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05); /* Subtle shadow for depth */
+
+    /* Centering content inside the box */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+     text-align: center;
+}
+
+/* Optional: Make the username bold inside the box */
+.reviewing h1 {
+    font-weight: bold !important;
+    font-size: 16px !important;
+    margin-top: 15px !important;
+    color: #ff6622; /* Matches your orange theme */
+}
+
+/* 1. The Sign Up Container (The Box) */
+.sign_up {
+    background-color: #f8f0fb; /* Light lavender tint */
+    margin: 50px 40px;         /* Added top/bottom margin for spacing */
+    height: auto;              /* Changed to auto so it grows with content */
+    min-height: 250px;
+    border: 1px solid #ddd;    /* Thin, reduced border */
+    border-radius: 15px;       /* Rounded corners */
+    padding: 40px;             
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05); 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* 2. Sign Up Header Text */
+.sign_up h1 {
+    font-family: Arial, sans-serif;
+    font-weight: 900;          /* EXTRA BOLD */
+    font-size: 32px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+/* 3. The Button (Corrected Selector) */
+.sign_up .buy_button {
+    background-color: #ff6622;
+    color: white;
+    border: none;
+    padding: 15px 40px;        /* Larger button for sign up */
+    border-radius: 5px;        
+    cursor: pointer;
+    font-weight: bold;
+    width: auto;               /* Changed to auto so it's not giant */
+    min-width: 200px;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.sign_up .buy_button:hover {
+    background-color: #e65511;
+    transform: scale(1.05);    /* Subtle pop effect */
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between; /* Logo/Icons on left, Menu on right */
+    align-items: center;            /* Vertical centering */
+    padding: 10px;
+    background-color: #e65511;         /* Professional dark footer */
+    color: white;
+}
+
+/* 2. Group thle Logo and Icons together on the left */
+.logo_icon {
+    display: flex;
+    align-items: center;            /* Centers icons vertically with text */
+    gap: 20px;                      /* Space between logo name and icons */
+}
+
+.footer-logo {
+    font-size: 24px;
+    font-weight: 900;               /* Extra Bold */
+    margin: 0;
+}
+
+/* 3. Ensure your existing social-row stays in a line */
+.social-row {
+    display: flex;
+    gap: 12px;
+}
+
+/* 4. Ensure Footer Menu stays in a line */
+.footer .menu_line {
+    display: flex;
+    gap: 20px;
+}
+
+.footer .logo_line {
+    color: #bbb;                    /* Lighter color for footer links */
+    font-size: 14px;
+}
+
+#footer-bottom { 
+  display: none; 
+}
+
+footer {
+    margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
+    display: block;
+}
+
+
+
